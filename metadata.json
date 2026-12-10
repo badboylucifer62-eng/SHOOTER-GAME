@@ -1,0 +1,6 @@
+{
+  "name": "WARZONE STRIKE",
+  "description": "Tactical 3D First-Person Shooter featuring three battlefields, five weapons, and intelligent enemy AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
